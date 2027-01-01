@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Feature Guide — Core &amp; Advanced Overview</title>
+  <meta
+    name="description"
+    content="An interactive, comprehensive overview of WhatsApp's core and advanced features: messaging, HD calling, media sharing, Status &amp; Channels, Communities, end-to-end encryption, Meta AI, multi-device sync, and WhatsApp Business."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="WhatsApp Feature Guide Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <path
+              d="M14 2.5C7.65 2.5 2.5 7.42 2.5 13.5c0 2.04.58 3.95 1.6 5.58L2.75 25l6.17-1.3c1.54.82 3.26 1.3 5.08 1.3 6.35 0 11.5-4.92 11.5-11S20.35 2.5 14 2.5Z"
+              fill="#25D366"
+            />
+            <path
+              d="M9.75 13.5h.01M14 13.5h.01M18.25 13.5h.01"
+              stroke="#0B141A"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>WhatsApp</strong>
+          <span class="brand-sub">Feature Guide</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary sections">
+        <a href="#messaging">Messaging</a>
+        <a href="#calling">Calling</a>
+        <a href="#media">Media</a>
+        <a href="#social">Social</a>
+        <a href="#communities">Communities</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#ai">Meta AI</a>
+        <a href="#devices">Devices</a>
+        <a href="#business">Business</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="mode-toggle"
+          id="readerModeBtn"
+          aria-pressed="false"
+          title="Toggle compact reading mode"
+        >
+          <span class="mode-dot" aria-hidden="true"></span>
+          <span>Reader View</span>
+        </button>
+        <button
+          type="button"
+          class="menu-btn"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#messaging">1. Core Messaging</a>
+      <a href="#calling">2. Voice &amp; Video Calling</a>
+      <a href="#media">3. Media &amp; File Sharing</a>
+      <a href="#social">4. Status &amp; Channels</a>
+      <a href="#communities">5. Communities</a>
+      <a href="#privacy">6. Privacy &amp; Security</a>
+      <a href="#ai">7. Meta AI Integration</a>
+      <a href="#devices">8. Multi-Device Support</a>
+      <a href="#business">9. Business &amp; Payments</a>
+      <a href="#summary">Quick Reference Matrix</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Launched in 2009 · Owned by Meta Platforms
+          </div>
+          <h1>
+            Messaging, calling, communities, and business — <span class="accent-underline">all in one chat.</span>
+          </h1>
+          <p class="hero-lead">
+            One of the world’s most popular cross-platform messaging and Voice over IP (VoIP) services,
+            WhatsApp has evolved from a simple text-based status app into an end-to-end encrypted communication,
+            social, and commercial ecosystem for billions of people worldwide.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#messaging">
+              Explore all 9 features
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#summary">Quick reference table</a>
+          </div>
+          <p class="hero-note">
+            Interactive editorial guide · Try the live formatting, calling, HD slider, privacy, and AI previews below.
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-label="Interactive illustration of WhatsApp features">
+          <div class="float-chip float-chip-top">
+            <span class="chip-icon" aria-hidden="true">🔒</span>
+            <div>
+              <strong>End-to-end encrypted</strong>
+              <span>Messages, calls &amp; files</span>
+            </div>
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-app-header">
+              <div class="avatar avatar-teal">DS</div>
+              <div class="phone-header-info">
+                <strong>Design Squad</strong>
+                <span>14 members · 3 online</span>
+              </div>
+              <div class="phone-header-icons" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M5 7h8a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2V9a2 2 0 012-2z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+
+            <div class="phone-chat-canvas">
+              <div class="e2ee-pill">
+                <span>🔒</span> Messages and calls are end-to-end encrypted.
+              </div>
+              <div class="bubble bubble-in">
+                <span class="bubble-author">Maya</span>
+                Anyone free for a <strong>quick screen share</strong> at 4?
+                <span class="bubble-time">10:12</span>
+              </div>
+              <div class="bubble bubble-out">
+                Count me in! Sending the <span class="mention">@Meta AI</span> recap &amp; PDF deck right now.
+                <span class="bubble-meta">10:13 <span class="ticks ticks-read" aria-label="Read">✓✓</span></span>
+                <span class="bubble-reaction" aria-hidden="true">👍 4</span>
+              </div>
+              <div class="bubble bubble-in bubble-voice">
+                <button type="button" class="mini-play" id="heroPlayBtn" aria-label="Toggle sample voice note">▶</button>
+                <div class="mini-wave" id="heroWave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="voice-speed-pill" id="heroSpeedLabel">1.5x</span>
+              </div>
+              <div class="bubble bubble-ai">
+                <span class="ai-badge">✨ Meta AI</span>
+                Recap ready: Launch moved to Tuesday, HD photos approved, UPI link verified.
+              </div>
+              <div class="video-note-row">
+                <div class="hero-video-note" title="Circular 60-second video message">
+                  <span class="hero-video-ring" aria-hidden="true"></span>
+                  <span class="hero-video-inner">0:18</span>
+                </div>
+                <div class="video-note-caption">
+                  <strong>Instant Video Note</strong>
+                  <span>Circular 60s clip · tap free</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-chip float-chip-bottom">
+            <span class="chip-icon chip-icon-green" aria-hidden="true">✓</span>
+            <div>
+              <strong>Up to 1,024 members</strong>
+              <span>Groups, polls &amp; Communities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Metrics Strip -->
+      <div class="container">
+        <div class="stats-strip" role="list" aria-label="Key WhatsApp capabilities at a glance">
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">2009</span>
+            <span class="stat-label">Year launched</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">1,024</span>
+            <span class="stat-label">Max group chat members</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">32</span>
+            <span class="stat-label">Max group call participants</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">2 GB</span>
+            <span class="stat-label">Max document size</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Linked companion devices</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-value">24 hrs</span>
+            <span class="stat-label">Status auto-expiry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter Quick-Jump Strip -->
+    <div class="chapter-strip" aria-label="Section index">
+      <div class="container chapter-scroll" id="chapterNav">
+        <a href="#messaging" data-section="messaging"><span>01</span> Messaging</a>
+        <a href="#calling" data-section="calling"><span>02</span> Calling</a>
+        <a href="#media" data-section="media"><span>03</span> Media &amp; Files</a>
+        <a href="#social" data-section="social"><span>04</span> Status &amp; Channels</a>
+        <a href="#communities" data-section="communities"><span>05</span> Communities</a>
+        <a href="#privacy" data-section="privacy"><span>06</span> Privacy &amp; Security</a>
+        <a href="#ai" data-section="ai"><span>07</span> Meta AI</a>
+        <a href="#devices" data-section="devices"><span>08</span> Multi-Device</a>
+        <a href="#business" data-section="business"><span>09</span> Business &amp; Pay</a>
+      </div>
+    </div>
+
+    <!-- Section 1: Core Messaging -->
+    <section class="section section-white" id="messaging">
+      <div class="container split-layout">
+        <div class="section-copy reveal">
+          <div class="section-kicker">01 · Core Messaging &amp; Communication</div>
+          <h2>Instant, expressive chats built to replace SMS.</h2>
+          <p class="section-lead">
+            At its heart, WhatsApp delivers reliable text communication over any internet connection,
+            eliminating traditional SMS charges while scaling cleanly from 1-on-1 conversations to bustling groups.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <span class="feature-marker" aria-hidden="true">01</span>
+              <div>
+                <h3>Individual &amp; Group Chats</h3>
+                <p>Message individuals or build groups with up to <strong>1,024 participants</strong>, complete with admin controls, member descriptions, and <code>@</code> mentions to notify specific people.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-marker" aria-hidden="true">02</span>
+              <div>
+                <h3>Message Formatting &amp; Reactions</h3>
+                <p>Style text with <strong>bold</strong>, <em>italics</em>, <s>strikethrough</s>, <code>monospace</code>, bulleted lists, numbered lists, and block quotes. React with any emoji, reply directly in busy threads, or <strong>edit sent messages within 15 minutes</strong>.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-marker" aria-hidden="true">03</span>
+              <div>
+                <h3>Voice &amp; Video Messages</h3>
+                <p>Hold the microphone icon to send instant voice notes playable at <strong>1x, 1.5x, or 2x</strong> speeds, or share short, circular <strong>60-second video clips</strong> directly inside the chat.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="interactive-card chat-lab reveal">
+          <div class="card-topbar">
+            <div>
+              <strong>Interactive Messaging Lab</strong>
+              <span>Try formatting syntax, emoji reactions, 15m edit &amp; playback speed</span>
+            </div>
+            <span class="live-badge">Live Demo</span>
+          </div>
+
+          <div class="chat-lab-header">
+            <div class="avatar avatar-dark">PT</div>
+            <div>
+              <strong>Product Team</strong>
+              <span>1,024 max participants · Admin controls active</span>
+            </div>
+            <span class="edit-window-chip" id="editTimerChip">Edit window: 14:58</span>
+          </div>
+
+          <div class="chat-lab-messages" id="chatLabMessages" aria-live="polite">
+            <div class="msg-row msg-row-in">
+              <div class="bubble bubble-in">
+                <span class="bubble-author">Arjun · Group Admin</span>
+                Welcome <span class="mention">@team</span>! Quick agenda:
+                <ul class="mini-list">
+                  <li>Finalize ~old draft~ *v2 copy*</li>
+                  <li>Drop the PDF deck before 5 PM</li>
+                </ul>
+                <span class="bubble-time">11:02</span>
+              </div>
+            </div>
+
+            <div class="msg-row msg-row-out" data-msg-id="sample-out">
+              <div class="bubble bubble-out">
+                <span class="reply-quote">Replying to Arjun · "Quick agenda"</span>
+                <span class="msg-text" id="editableSampleText">Sounds good! <strong>Bold ideas</strong>, <em>clean layout</em>, and <code>ship_v2</code> ready.</span>
+                <span class="bubble-meta"><span class="edited-label" id="editedLabel" hidden>Edited · </span>11:03 <span class="ticks ticks-read">✓✓</span></span>
+                <span class="bubble-reaction" id="sampleReaction" hidden></span>
+              </div>
+              <div class="msg-tools">
+                <button type="button" class="emoji-btn" data-react="❤️" aria-label="React with heart">❤️</button>
+                <button type="button" class="emoji-btn" data-react="👍" aria-label="React with thumbs up">👍</button>
+                <button type="button" class="emoji-btn" data-react="😂" aria-label="React with laugh">😂</button>
+                <button type="button" class="text-tool-btn" id="editSampleBtn">Edit</button>
+              </div>
+            </div>
+
+            <div class="msg-row msg-row-in">
+              <div class="bubble bubble-in voice-lab-bubble">
+                <button type="button" class="voice-play-btn" id="voiceLabPlayBtn" aria-label="Play voice note">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M3 2l9 5-9 5V2z"/></svg>
+                </button>
+                <div class="voice-track">
+                  <div class="voice-bars" id="voiceLabBars" aria-hidden="true"></div>
+                  <div class="voice-time-row">
+                    <span id="voiceElapsed">0:00</span>
+                    <span>0:24</span>
+                  </div>
+                </div>
+                <button type="button" class="speed-toggle-btn" id="voiceSpeedBtn" aria-label="Change voice playback speed">1x</button>
+              </div>
+            </div>
+
+            <div class="msg-row msg-row-in video-row">
+              <button type="button" class="video-circle-demo" id="videoCircleBtn" aria-label="Play circular 60-second video message preview">
+                <svg class="video-ring-svg" viewBox="0 0 96 96" aria-hidden="true">
+                  <circle cx="48" cy="48" r="44" class="ring-bg" />
+                  <circle cx="48" cy="48" r="44" class="ring-fg" id="videoRingFg" />
+                </svg>
+                <div class="video-circle-core">
+                  <span class="video-avatar-dot" aria-hidden="true"></span>
+                  <span class="video-duration" id="videoCircleLabel">0:60</span>
+                </div>
+              </button>
+              <div class="video-side-info">
+                <strong>Circular Video Message</strong>
+                <span>Tap to preview up to 60 seconds right inside the thread.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="format-toolbar" aria-label="Formatting helpers">
+            <button type="button" data-wrap="*" title="Bold (*text*)"><strong>B</strong></button>
+            <button type="button" data-wrap="_" title="Italic (_text_)"><em>I</em></button>
+            <button type="button" data-wrap="~" title="Strikethrough (~text~)"><s>S</s></button>
+            <button type="button" data-wrap="`" title="Monospace (`text`)"><code>&lt;/&gt;</code></button>
+            <button type="button" data-prefix="> " title="Block quote">❝</button>
+            <button type="button" data-prefix="- " title="Bulleted list">• List</button>
+            <button type="button" data-prefix="1. " title="Numbered list">1. List</button>
+          </div>
+
+          <form class="chat-composer" id="chatComposer">
+            <input
+              type="text"
+              id="chatInput"
+              placeholder="Type a message (try *bold*, _italic_, ~strike~, `code`)..."
+              aria-label="Message input"
+              maxlength="240"
+            />
+            <button type="submit" class="send-btn" aria-label="Send message">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Voice and Video Calling -->
+    <section class="section section-cream" id="calling">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <div class="section-kicker">02 · Voice &amp; Video Calling</div>
+          <h2>Crystal-clear HD calls across the globe.</h2>
+          <p class="section-lead">
+            Place free, high-definition voice and video calls anywhere an internet connection reaches —
+            with room for up to <strong>32 participants</strong>, live screen sharing, and mobile multitasking.
+          </p>
+        </div>
+
+        <div class="call-showcase reveal">
+          <div class="call-stage-topbar">
+            <div class="call-status">
+              <span class="live-dot-green" aria-hidden="true"></span>
+              <strong>Weekly Product Sync</strong>
+              <span class="call-count">32 participants max · HD Voice &amp; Video</span>
+            </div>
+            <button type="button" class="call-link-btn" id="copyCallLinkBtn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span id="copyCallLinkLabel">Copy Call Link</span>
+            </button>
+          </div>
+
+          <div class="call-stage-grid" id="callStage">
+            <div class="call-tile tile-speaker is-active" data-tile="speaker">
+              <div class="tile-avatar tile-av-1">MK</div>
+              <div class="tile-badge-row">
+                <span class="tile-name">Maya Krishnan</span>
+                <span class="speaking-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <span class="spotlight-tag">Speaker Spotlight</span>
+            </div>
+
+            <div class="call-tile" data-tile="2">
+              <div class="tile-avatar tile-av-2">DL</div>
+              <div class="tile-badge-row">
+                <span class="tile-name">Daniel Lee</span>
+              </div>
+            </div>
+
+            <div class="call-tile" data-tile="3">
+              <div class="tile-avatar tile-av-3">SR</div>
+              <div class="tile-badge-row">
+                <span class="tile-name">Sofia Reyes</span>
+              </div>
+            </div>
+
+            <div class="call-tile tile-overflow" data-tile="overflow">
+              <div class="overflow-count">+28</div>
+              <div class="overflow-label">Other participants connected in HD</div>
+            </div>
+
+            <div class="screen-share-overlay" id="screenShareOverlay" hidden>
+              <div class="shared-window">
+                <div class="shared-bar">
+                  <span class="shared-dot red"></span>
+                  <span class="shared-dot yellow"></span>
+                  <span class="shared-dot green"></span>
+                  <span class="shared-title">Q3 Roadmap Presentation — Shared by Maya</span>
+                </div>
+                <div class="shared-body">
+                  <div class="shared-chart">
+                    <div class="bar-col"><span style="height: 45%"></span><small>Q1</small></div>
+                    <div class="bar-col"><span style="height: 68%"></span><small>Q2</small></div>
+                    <div class="bar-col"><span style="height: 92%"></span><small>Q3</small></div>
+                    <div class="bar-col"><span style="height: 78%"></span><small>Q4</small></div>
+                  </div>
+                  <div class="shared-notes">
+                    <strong>Live Screen Share</strong>
+                    <p>Walk through presentations, troubleshoot devices, or collaborate together directly inside your group call.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="call-controls" role="group" aria-label="Call demo controls">
+            <button type="button" class="call-ctrl-btn is-active" id="toggleSpotlightBtn" aria-pressed="true">
+              Speaker Spotlight
+            </button>
+            <button type="button" class="call-ctrl-btn" id="toggleScreenShareBtn" aria-pressed="false">
+              Screen Share
+            </button>
+            <button type="button" class="call-ctrl-btn" id="togglePipBtn" aria-pressed="false">
+              Minimize to PiP
+            </button>
+          </div>
+        </div>
+
+        <div class="three-card-row">
+          <article class="info-card reveal">
+            <span class="card-num">32×</span>
+            <h3>Group Voice &amp; Video</h3>
+            <p>Connect up to 32 participants at once with speaker spotlight keeping the active voice front and center.</p>
+          </article>
+          <article class="info-card reveal">
+            <span class="card-num">URL</span>
+            <h3>Shareable Call Links</h3>
+            <p>Generate one-tap links so friends or teammates can drop into a call anytime — familiar like Zoom or Google Meet.</p>
+          </article>
+          <article class="info-card reveal">
+            <span class="card-num">PiP</span>
+            <h3>Picture-in-Picture</h3>
+            <p>On mobile devices, minimize any video call into a floating window so you can check notes or reply across apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Media & File Sharing -->
+    <section class="section section-white" id="media">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-kicker">03 · Media &amp; File Sharing</div>
+            <h2>Send sharp photos, 2 GB files, and live maps.</h2>
+          </div>
+          <p class="section-lead">
+            Skip email attachments and cloud links. WhatsApp handles high-resolution media, heavyweight documents,
+            real-time locations, and contact cards natively inside any conversation.
+          </p>
+        </div>
+
+        <!-- HD Comparison Slider -->
+        <div class="hd-card reveal">
+          <div class="hd-card-top">
+            <div>
+              <h3>Photos &amp; Videos — HD Quality Toggle</h3>
+              <p>Built-in editor lets you <strong>crop</strong>, <strong>draw</strong>, add <strong>stickers</strong>, or insert <strong>text</strong> — plus an <strong>HD</strong> toggle to avoid heavy compression.</p>
+            </div>
+            <div class="editor-chips" aria-label="Built-in editing tools">
+              <button type="button" class="editor-chip" data-overlay="crop">Crop</button>
+              <button type="button" class="editor-chip" data-overlay="draw">Draw</button>
+              <button type="button" class="editor-chip" data-overlay="sticker">Stickers</button>
+              <button type="button" class="editor-chip" data-overlay="text">Text</button>
+            </div>
+          </div>
+
+          <div class="compare-stage" id="compareStage">
+            <img
+              src="assets/hd-coastal.jpg"
+              alt="Crisp high-definition coastal cliffside town at golden hour"
+              class="compare-img compare-img-base"
+              draggable="false"
+            />
+            <div class="compare-compressed-wrap" id="compareCompressedWrap">
+              <img
+                src="assets/hd-coastal.jpg"
+                alt=""
+                aria-hidden="true"
+                class="compare-img compare-img-compressed"
+                draggable="false"
+              />
+            </div>
+
+            <div class="compare-label compare-label-hd">HD · High Resolution</div>
+            <div class="compare-label compare-label-std">Standard · Compressed</div>
+
+            <div class="editor-overlay-layer" id="editorOverlayLayer" aria-hidden="true">
+              <div class="ov-crop" id="ovCrop" hidden></div>
+              <svg class="ov-draw" id="ovDraw" viewBox="0 0 800 500" hidden>
+                <path d="M180 280 C260 190, 390 360, 520 210 S650 180, 690 250" fill="none" stroke="#25D366" stroke-width="8" stroke-linecap="round"/>
+              </svg>
+              <div class="ov-sticker" id="ovSticker" hidden>🌅 Golden Hour</div>
+              <div class="ov-text" id="ovText" hidden>Amalfi memories · 2027</div>
+            </div>
+
+            <div class="compare-divider" id="compareDivider" aria-hidden="true">
+              <span class="compare-knob">↔</span>
+            </div>
+            <input
+              type="range"
+              min="10"
+              max="90"
+              value="50"
+              id="compareRange"
+              class="compare-range"
+              aria-label="Drag to compare HD and standard compressed photo quality"
+            />
+          </div>
+        </div>
+
+        <div class="bento-two reveal">
+          <!-- Documents -->
+          <article class="bento-card">
+            <div class="bento-card-head">
+              <h3>Document Sharing — Up to 2 GB</h3>
+              <span class="cap-pill">Max 2 GB</span>
+            </div>
+            <p>Exchange workbooks, decks, PDFs, Word docs, and APKs without third-party storage links.</p>
+
+            <div class="file-list" id="fileList">
+              <button type="button" class="file-item is-selected" data-size="14.8 MB" data-pct="4" data-note="High-resolution vector brochure ready for print.">
+                <span class="file-ext ext-pdf">PDF</span>
+                <span class="file-info">
+                  <strong>Annual_Report_2027.pdf</strong>
+                  <span>14.8 MB · 48 pages</span>
+                </span>
+              </button>
+              <button type="button" class="file-item" data-size="6.2 MB" data-pct="2" data-note="Editable project brief shared with review comments intact.">
+                <span class="file-ext ext-doc">DOCX</span>
+                <span class="file-info">
+                  <strong>Launch_Proposal_v3.docx</strong>
+                  <span>6.2 MB · Word document</span>
+                </span>
+              </button>
+              <button type="button" class="file-item" data-size="42.1 MB" data-pct="9" data-note="Multi-sheet financial workbook preserved with formulas.">
+                <span class="file-ext ext-xls">XLSX</span>
+                <span class="file-info">
+                  <strong>Budget_Forecast.xlsx</strong>
+                  <span>42.1 MB · Spreadsheet</span>
+                </span>
+              </button>
+              <button type="button" class="file-item" data-size="1.4 GB" data-pct="70" data-note="Full Android build package — still comfortably under the 2 GB cap.">
+                <span class="file-ext ext-apk">APK</span>
+                <span class="file-info">
+                  <strong>Release_Candidate_4.apk</strong>
+                  <span>1.4 GB · App installer</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="capacity-meter">
+              <div class="capacity-labels">
+                <span id="capacityText">14.8 MB of 2 GB limit</span>
+                <span id="capacityNote">Print-ready brochure</span>
+              </div>
+              <div class="capacity-bar"><span id="capacityFill" style="width: 4%"></span></div>
+            </div>
+          </article>
+
+          <!-- Location & vCard -->
+          <article class="bento-card">
+            <div class="bento-card-head">
+              <h3>Location &amp; Contact Sharing</h3>
+              <span class="cap-pill" id="locStatusPill">Live · 1 hr</span>
+            </div>
+            <p>Drop a static map pin, share real-time <strong>Live Location</strong> for 15 min, 1 hour, or 8 hours, or send <strong>vCards</strong> straight from your address book.</p>
+
+            <div class="map-widget">
+              <svg viewBox="0 0 420 190" class="mini-map" role="img" aria-label="Stylized map preview showing shared live location pin">
+                <rect width="420" height="190" fill="#EDF3EE" />
+                <path d="M0 40 L420 70 M0 120 L420 100 M95 0 L130 190 M250 0 L225 190 M340 0 L375 190" stroke="#FFFFFF" stroke-width="10" />
+                <path d="M0 155 Q160 110 420 145" fill="none" stroke="#C6E4D1" stroke-width="18" />
+                <path d="M180 0 L195 190" stroke="#DCE8DE" stroke-width="6" />
+                <rect x="28" y="62" width="52" height="36" rx="6" fill="#DCE9DF" />
+                <rect x="275" y="18" width="48" height="40" rx="6" fill="#DCE9DF" />
+                <rect x="148" y="72" width="60" height="30" rx="6" fill="#DCE9DF" />
+                <circle id="livePulseOuter" cx="235" cy="108" r="28" fill="#25D366" opacity="0.22" />
+                <circle id="livePulseInner" cx="235" cy="108" r="14" fill="#25D366" opacity="0.4" />
+                <circle cx="235" cy="108" r="8" fill="#008069" stroke="#FFFFFF" stroke-width="3" />
+              </svg>
+
+              <div class="loc-controls">
+                <button type="button" class="loc-pill" data-loc="static">Static Pin</button>
+                <button type="button" class="loc-pill" data-loc="15 min">15 min</button>
+                <button type="button" class="loc-pill is-active" data-loc="1 hour">1 hour</button>
+                <button type="button" class="loc-pill" data-loc="8 hours">8 hours</button>
+              </div>
+            </div>
+
+            <div class="vcard-row">
+              <div class="avatar avatar-teal">NR</div>
+              <div class="vcard-info">
+                <strong>Nisha Rao · vCard</strong>
+                <span>Design Director · Shared from Contacts</span>
+              </div>
+              <button type="button" class="vcard-btn" id="saveVcardBtn">Message</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Status & Channels -->
+    <section class="section section-cream" id="social">
+      <div class="container split-layout split-reverse">
+        <div class="interactive-card social-lab reveal">
+          <div class="social-tabs" role="tablist" aria-label="Status and Channels demo">
+            <button type="button" class="social-tab is-active" role="tab" aria-selected="true" data-social-tab="status">
+              Status (24 hrs)
+            </button>
+            <button type="button" class="social-tab" role="tab" aria-selected="false" data-social-tab="channels">
+              Channels (Broadcast)
+            </button>
+          </div>
+
+          <!-- Status Panel -->
+          <div class="social-panel" id="panel-status">
+            <div class="story-rings" role="group" aria-label="Sample Status updates">
+              <button type="button" class="story-ring is-active" data-story="0">
+                <span class="ring-border"><span class="avatar avatar-teal">AL</span></span>
+                <small>Ananya</small>
+              </button>
+              <button type="button" class="story-ring" data-story="1">
+                <span class="ring-border"><span class="avatar avatar-amber">KR</span></span>
+                <small>Kabir</small>
+              </button>
+              <button type="button" class="story-ring" data-story="2">
+                <span class="ring-border"><span class="avatar avatar-dark">EH</span></span>
+                <small>Elena</small>
+              </button>
+            </div>
+
+            <div class="story-viewer" id="storyViewer">
+              <div class="story-progress-bars" aria-hidden="true">
+                <span class="sp-bar"><i id="spFill0"></i></span>
+                <span class="sp-bar"><i id="spFill1"></i></span>
+                <span class="sp-bar"><i id="spFill2"></i></span>
+              </div>
+              <div class="story-meta">
+                <strong id="storyAuthor">Ananya · 2h ago</strong>
+                <span id="storyExpires">Expires in 22h</span>
+              </div>
+              <div class="story-body" id="storyBody">
+                <span class="story-tag" id="storyTag">Text Status</span>
+                <h4 id="storyQuote">“Coffee taste test at the new studio before sunset ☕✨”</h4>
+              </div>
+              <div class="story-nav-row">
+                <button type="button" class="story-nav-btn" id="prevStoryBtn">← Prev</button>
+                <button type="button" class="story-nav-btn" id="nextStoryBtn">Next →</button>
+              </div>
+            </div>
+
+            <div class="privacy-selector">
+              <span class="tiny-label">Who can see my Status</span>
+              <div class="pill-group" role="group" aria-label="Status privacy setting">
+                <button type="button" class="small-pill is-active" data-status-priv="All contacts">All contacts</button>
+                <button type="button" class="small-pill" data-status-priv="Only share with...">Specific</button>
+                <button type="button" class="small-pill" data-status-priv="Contacts except...">Exclude</button>
+              </div>
+              <span class="privacy-readout" id="statusPrivReadout">Visible to: All contacts · auto-deletes after 24 hours</span>
+            </div>
+          </div>
+
+          <!-- Channels Panel -->
+          <div class="social-panel" id="panel-channels" hidden>
+            <div class="channel-head">
+              <div class="avatar avatar-dark">GN</div>
+              <div>
+                <strong>Global Nature Dispatch ✓</strong>
+                <span>Updates tab · 2.4M followers (unlimited)</span>
+              </div>
+              <button type="button" class="follow-btn" id="followChannelBtn">Following</button>
+            </div>
+
+            <div class="channel-feed">
+              <div class="channel-post">
+                <span class="post-label">Channel Broadcast · One-Way</span>
+                <p>Which topic should headline Sunday’s photo essay? Vote below — your profile stays private from other followers.</p>
+                <div class="poll-box" id="channelPoll">
+                  <button type="button" class="poll-option" data-option="0">
+                    <span class="poll-fill" style="width: 58%"></span>
+                    <span class="poll-label">Coastal Lighthouses</span>
+                    <span class="poll-pct">58%</span>
+                  </button>
+                  <button type="button" class="poll-option" data-option="1">
+                    <span class="poll-fill" style="width: 27%"></span>
+                    <span class="poll-label">Alpine Railways</span>
+                    <span class="poll-pct">27%</span>
+                  </button>
+                  <button type="button" class="poll-option" data-option="2">
+                    <span class="poll-fill" style="width: 15%"></span>
+                    <span class="poll-label">Night Markets</span>
+                    <span class="poll-pct">15%</span>
+                  </button>
+                </div>
+                <div class="channel-reactions">
+                  <button type="button" class="react-chip" data-count="1240">❤️ <span>1,240</span></button>
+                  <button type="button" class="react-chip" data-count="482">🌍 <span>482</span></button>
+                  <button type="button" class="react-chip" data-count="215">👏 <span>215</span></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="channel-locked-bar">
+              🔒 One-way broadcast · Followers react with emojis, direct replies disabled for privacy
+            </div>
+          </div>
+        </div>
+
+        <div class="section-copy reveal">
+          <div class="section-kicker">04 · Status &amp; Channels</div>
+          <h2>Ephemeral moments and one-way broadcasts.</h2>
+          <p class="section-lead">
+            Beyond private messaging, WhatsApp introduces lightweight social sharing and massive public broadcasts
+            inside the dedicated <strong>Updates</strong> tab.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <span class="feature-marker" aria-hidden="true">01</span>
+              <div>
+                <h3>WhatsApp Status (24 Hours)</h3>
+                <p>Inspired by Stories on Instagram and Snapchat, share text, photos, videos, and GIFs that disappear automatically after <strong>24 hours</strong> — with privacy rules for all contacts, selected contacts, or excluded contacts.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-marker" aria-hidden="true">02</span>
+              <div>
+                <h3>WhatsApp Channels</h3>
+                <p>A one-way broadcast tool for celebrities, news outlets, sports teams, and creators to send text, photos, videos, stickers, and polls to an <strong>unlimited number of followers</strong>. Followers cannot reply directly, preserving privacy while reacting with emojis.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Communities -->
+    <section class="section section-white" id="communities">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-kicker">05 · Communities</div>
+            <h2>Multiple related groups under one clear umbrella.</h2>
+          </div>
+          <p class="section-lead">
+            Built for organizations, schools, neighborhoods, and workplaces — group related chats together
+            with a central <strong>Announcements</strong> channel that reaches every member at once.
+          </p>
+        </div>
+
+        <div class="community-explorer reveal">
+          <div class="community-presets" role="group" aria-label="Choose a Community example">
+            <button type="button" class="preset-tab is-active" data-community="school">Oakridge School</button>
+            <button type="button" class="preset-tab" data-community="neighborhood">Maple St. Neighbors</button>
+            <button type="button" class="preset-tab" data-community="work">Harbor Studio</button>
+          </div>
+
+          <div class="community-grid">
+            <div class="community-tree">
+              <div class="umbrella-node">
+                <span class="umbrella-icon" aria-hidden="true">🏫</span>
+                <div>
+                  <strong id="commTitle">Oakridge School Community</strong>
+                  <span id="commMembers">480 members · 4 groups</span>
+                </div>
+              </div>
+              <div class="tree-branches" id="commBranches"></div>
+            </div>
+
+            <div class="community-detail">
+              <div class="comm-detail-head">
+                <div>
+                  <span class="tiny-label" id="commGroupType">Central Broadcast</span>
+                  <h3 id="commGroupName">Announcements</h3>
+                </div>
+                <span class="cap-pill" id="commGroupCount">480 members</span>
+              </div>
+              <p class="comm-desc" id="commGroupDesc"></p>
+              <div class="comm-messages" id="commMessages"></div>
+              <div class="comm-broadcast-row">
+                <button type="button" class="btn btn-primary btn-sm" id="sendBroadcastBtn">
+                  Broadcast sample update to all groups
+                </button>
+                <span class="broadcast-feedback" id="broadcastFeedback" aria-live="polite"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Privacy & Security (Dark Signature Band) -->
+    <section class="section section-dark" id="privacy">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-kicker kicker-dark">06 · Privacy &amp; Security</div>
+            <h2>End-to-end encrypted by default. No exceptions.</h2>
+          </div>
+          <p class="section-lead lead-dark">
+            Every personal message, call, photo, and file is locked between sender and recipient —
+            not even WhatsApp or Meta can read or listen to what you share.
+          </p>
+        </div>
+
+        <div class="privacy-grid reveal">
+          <div class="privacy-controls-card">
+            <h3>Interactive Privacy Controls</h3>
+            <p class="muted-dark">Toggle settings below to watch the live chat preview update immediately.</p>
+
+            <div class="control-row">
+              <div>
+                <strong>Read Receipts (blue ticks)</strong>
+                <span>Disable so others won’t see blue ticks when you read</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="toggleReadReceipts" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="control-row">
+              <div>
+                <strong>Silence Unknown Callers</strong>
+                <span>Block ringtone spam while logging calls quietly</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="toggleSilenceCalls" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="control-row">
+              <div>
+                <strong>Hide Last Seen &amp; Online</strong>
+                <span>Also restrict Profile Photo &amp; About info visibility</span>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="toggleHidePresence" />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="control-row control-stack">
+              <div>
+                <strong>Disappearing Messages Timer</strong>
+                <span>Auto-delete new messages in a thread</span>
+              </div>
+              <div class="timer-pills" role="group" aria-label="Disappearing messages duration">
+                <button type="button" class="dark-pill" data-timer="Off">Off</button>
+                <button type="button" class="dark-pill is-active" data-timer="24 hours">24 hours</button>
+                <button type="button" class="dark-pill" data-timer="7 days">7 days</button>
+                <button type="button" class="dark-pill" data-timer="90 days">90 days</button>
+              </div>
+            </div>
+
+            <div class="security-note-strip">
+              <span>🛡️</span>
+              <span><strong>App Lock:</strong> Secure the entire app behind fingerprint or Face ID authentication.</span>
+            </div>
+          </div>
+
+          <div class="privacy-preview-col">
+            <!-- Live Status Chat Card -->
+            <div class="dark-preview-card">
+              <div class="dp-header">
+                <div class="avatar avatar-green-dark">RS</div>
+                <div>
+                  <strong>Rohan Sen</strong>
+                  <span id="previewPresence">Online · Last seen today at 14:22</span>
+                </div>
+                <span class="timer-badge" id="previewTimerBadge">⏱ 24 hours</span>
+              </div>
+              <div class="dp-body">
+                <div class="dp-silenced" id="silencedCallBanner" hidden>
+                  🔕 Silenced unknown caller · +1 (555) 014-8920
+                </div>
+                <div class="dp-bubble-out">
+                  Sending the final contract over right now.
+                  <span class="dp-meta">
+                    14:24
+                    <span class="ticks ticks-read" id="previewTicks">✓✓</span>
+                  </span>
+                </div>
+
+                <!-- View Once -->
+                <div class="view-once-card" id="viewOnceCard">
+                  <button type="button" class="view-once-btn" id="openViewOnceBtn">
+                    <span class="vo-icon" aria-hidden="true">①</span>
+                    <div>
+                      <strong id="voTitle">View Once Photo</strong>
+                      <span id="voSub">Tap to open · Screenshots blocked</span>
+                    </div>
+                  </button>
+                  <button type="button" class="vo-reset" id="resetViewOnceBtn" hidden>Reset demo</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chat Lock Card -->
+            <div class="dark-preview-card chat-lock-card">
+              <div class="lock-top">
+                <span class="lock-icon" aria-hidden="true" id="lockIconGlyph">🔒</span>
+                <div>
+                  <strong>Locked Chats Folder</strong>
+                  <span>Hidden behind biometrics or secret code</span>
+                </div>
+              </div>
+
+              <div class="lock-state-locked" id="lockStateLocked">
+                <p class="muted-dark">Enter demo secret code <code>2027</code> or simulate Face ID / Fingerprint.</p>
+                <div class="lock-actions">
+                  <input
+                    type="password"
+                    id="secretCodeInput"
+                    maxlength="4"
+                    placeholder="Code (2027)"
+                    aria-label="Enter secret code 2027 to unlock sample chat"
+                  />
+                  <button type="button" class="btn-unlock" id="unlockCodeBtn">Unlock</button>
+                  <button type="button" class="btn-bio" id="unlockBioBtn">Face ID</button>
+                </div>
+                <span class="lock-error" id="lockError" aria-live="polite"></span>
+              </div>
+
+              <div class="lock-state-open" id="lockStateOpen" hidden>
+                <div class="unlocked-chat-row">
+                  <strong>Tax &amp; Legal Advisor</strong>
+                  <span>“Your updated documents are stored securely.”</span>
+                </div>
+                <button type="button" class="vo-reset" id="relockBtn">Lock folder again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Meta AI Integration -->
+    <section class="section section-sage" id="ai">
+      <div class="container split-layout">
+        <div class="section-copy reveal">
+          <div class="section-kicker">07 · Meta AI Integration</div>
+          <h2>An assistant woven right into search and group chats.</h2>
+          <p class="section-lead">
+            Ask Meta AI questions directly from the search bar, generate custom images from text prompts,
+            summarize long threads, or summon it inside any group chat with <strong><code>@Meta AI</code></strong>
+            to settle debates or brainstorm ideas.
+          </p>
+
+          <div class="ai-capabilities">
+            <div class="ai-cap-item">
+              <span aria-hidden="true">🎨</span>
+              <div><strong>Image Generation</strong><span>Turn short text prompts into custom artwork inside chat.</span></div>
+            </div>
+            <div class="ai-cap-item">
+              <span aria-hidden="true">📝</span>
+              <div><strong>Thread Summaries</strong><span>Catch up on dozens of unread group messages in seconds.</span></div>
+            </div>
+            <div class="ai-cap-item">
+              <span aria-hidden="true">💡</span>
+              <div><strong><code>@Meta AI</code> in Groups</strong><span>Brainstorm ideas or settle friendly debates neutrally.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="interactive-card ai-lab reveal">
+          <div class="card-topbar">
+            <div>
+              <strong>@Meta AI Preview</strong>
+              <span>Simulated interactive preview — click any prompt chip</span>
+            </div>
+            <span class="ai-ring-icon" aria-hidden="true"></span>
+          </div>
+
+          <div class="ai-prompt-chips">
+            <button type="button" class="ai-chip is-active" data-ai-prompt="image">🎨 Generate rooftop garden</button>
+            <button type="button" class="ai-chip" data-ai-prompt="summary">📝 Summarize thread</button>
+            <button type="button" class="ai-chip" data-ai-prompt="debate">⚖️ Settle a debate</button>
+            <button type="button" class="ai-chip" data-ai-prompt="brainstorm">💡 Brainstorm ideas</button>
+          </div>
+
+          <div class="ai-thread" id="aiThread" aria-live="polite">
+            <div class="ai-user-msg">
+              <span class="mention">@Meta AI</span> generate a dreamy twilight rooftop greenhouse garden with warm lanterns.
+            </div>
+            <div class="ai-bot-msg">
+              <span class="ai-badge">✨ Meta AI</span>
+              <p>Here is a concept for your rooftop greenhouse garden at twilight:</p>
+              <img
+                src="assets/meta-ai-garden.jpg"
+                alt="Illustration of a serene rooftop greenhouse garden at twilight with warm amber paper lanterns"
+                class="ai-generated-img"
+              />
+            </div>
+          </div>
+
+          <form class="ai-input-bar" id="aiCustomForm">
+            <input
+              type="text"
+              id="aiCustomInput"
+              placeholder="Ask @Meta AI (e.g., plan a weekend trip)..."
+              aria-label="Ask Meta AI preview"
+              maxlength="140"
+            />
+            <button type="submit" class="send-btn">Ask</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Multi-Device Support & Accessibility -->
+    <section class="section section-white" id="devices">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-kicker">08 · Multi-Device Support &amp; Accessibility</div>
+            <h2>One account across five devices — even if your phone is offline.</h2>
+          </div>
+          <p class="section-lead">
+            Link up to <strong>4 companion devices</strong> alongside your primary phone. Unlike older versions,
+            your phone no longer needs to remain connected for desktop, web, tablet, or secondary phones to stay in sync.
+          </p>
+        </div>
+
+        <div class="device-sync-card reveal">
+          <div class="sync-header">
+            <div class="sync-status-line">
+              <span class="live-dot-green" id="primaryDot" aria-hidden="true"></span>
+              <strong id="syncHeadline">Primary phone online · All 4 linked devices synced</strong>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="simulateOfflineBtn" aria-pressed="false">
+              Simulate primary phone offline
+            </button>
+          </div>
+
+          <div class="device-constellation" id="deviceConstellation">
+            <div class="device-node primary-node" id="primaryDeviceNode">
+              <span class="dev-emoji" aria-hidden="true">📱</span>
+              <strong>Primary Phone</strong>
+              <span class="dev-state" id="primaryDevState">Online</span>
+            </div>
+
+            <div class="device-connectors" aria-hidden="true">
+              <span class="conn-line"></span>
+            </div>
+
+            <div class="linked-grid">
+              <div class="device-node linked-node">
+                <span class="dev-slot">Linked 1 / 4</span>
+                <span class="dev-emoji" aria-hidden="true">💻</span>
+                <strong>Desktop App</strong>
+                <span class="dev-sub">Windows / Mac</span>
+                <span class="dev-pill">Active</span>
+              </div>
+              <div class="device-node linked-node">
+                <span class="dev-slot">Linked 2 / 4</span>
+                <span class="dev-emoji" aria-hidden="true">🌐</span>
+                <strong>WhatsApp Web</strong>
+                <span class="dev-sub">Any modern browser</span>
+                <span class="dev-pill">Active</span>
+              </div>
+              <div class="device-node linked-node">
+                <span class="dev-slot">Linked 3 / 4</span>
+                <span class="dev-emoji" aria-hidden="true">📲</span>
+                <strong>Tablet</strong>
+                <span class="dev-sub">Synced history</span>
+                <span class="dev-pill">Active</span>
+              </div>
+              <div class="device-node linked-node">
+                <span class="dev-slot">Linked 4 / 4</span>
+                <span class="dev-emoji" aria-hidden="true">📱</span>
+                <strong>Secondary Phone</strong>
+                <span class="dev-sub">Independent session</span>
+                <span class="dev-pill">Active</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat Backups Strip -->
+          <div class="backup-panel">
+            <div class="backup-info">
+              <h3>Automatic Encrypted Chat Backups</h3>
+              <p id="backupDesc">Android chats and media back up automatically to <strong>Google Drive</strong> with optional end-to-end encryption.</p>
+            </div>
+            <div class="backup-controls">
+              <div class="pill-group" role="group" aria-label="Choose platform backup">
+                <button type="button" class="small-pill is-active" data-platform="android">Android · Google Drive</button>
+                <button type="button" class="small-pill" data-platform="ios">iOS · iCloud</button>
+              </div>
+              <label class="inline-check">
+                <input type="checkbox" id="toggleE2eeBackup" checked />
+                <span>E2EE Backup: <strong id="e2eeBackupLabel">Enabled</strong></span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: WhatsApp Business & Payments -->
+    <section class="section section-cream" id="business">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <div class="section-kicker">09 · WhatsApp Business &amp; Payments</div>
+            <h2>Turn everyday conversations into a storefront and checkout.</h2>
+          </div>
+          <p class="section-lead">
+            For entrepreneurs and enterprises, the dedicated <strong>WhatsApp Business</strong> app adds rich profiles,
+            catalogs, messaging automation, and seamless regional payments inside chat.
+          </p>
+        </div>
+
+        <div class="business-grid reveal">
+          <!-- Storefront / Catalog -->
+          <article class="bento-card">
+            <div class="biz-profile-head">
+              <div class="avatar avatar-dark">VR</div>
+              <div>
+                <strong>Verde Roast Coffee ✓</strong>
+                <span>Mon–Sun, 7:00 AM–8:00 PM · verderoast.example</span>
+              </div>
+            </div>
+            <p class="biz-address">📍 42 Market Lane · Business Profile &amp; Digital Catalog</p>
+
+            <div class="catalog-grid">
+              <div class="catalog-item">
+                <div class="cat-swatch swatch-a" aria-hidden="true">☕</div>
+                <strong>Single-Origin Blend</strong>
+                <span class="cat-price">$14.00</span>
+                <button type="button" class="cat-add-btn" data-item="Single-Origin Blend">Inquire</button>
+              </div>
+              <div class="catalog-item">
+                <div class="cat-swatch swatch-b" aria-hidden="true">🫖</div>
+                <strong>Pour-Over Kit</strong>
+                <span class="cat-price">$38.00</span>
+                <button type="button" class="cat-add-btn" data-item="Pour-Over Kit">Inquire</button>
+              </div>
+              <div class="catalog-item">
+                <div class="cat-swatch swatch-c" aria-hidden="true">🎁</div>
+                <strong>Tasting Flight</strong>
+                <span class="cat-price">$24.00</span>
+                <button type="button" class="cat-add-btn" data-item="Tasting Flight">Inquire</button>
+              </div>
+            </div>
+
+            <div class="catalog-toast" id="catalogToast" aria-live="polite">
+              Select any catalog product to simulate sending an order inquiry.
+            </div>
+          </article>
+
+          <!-- Automation Tools -->
+          <article class="bento-card">
+            <h3>Automation Tools</h3>
+            <p>Respond instantaneously with greeting messages, away notices, and shortcut quick replies.</p>
+
+            <div class="auto-tabs" role="tablist" aria-label="Automation message types">
+              <button type="button" class="small-pill is-active" data-auto="greeting">Greeting</button>
+              <button type="button" class="small-pill" data-auto="away">Away</button>
+              <button type="button" class="small-pill" data-auto="quick">Quick Replies</button>
+            </div>
+
+            <div class="auto-preview" id="autoPreview">
+              <span class="auto-label">Automated Greeting Message</span>
+              <div class="bubble bubble-in">
+                Welcome to Verde Roast! 👋 Ask about today’s single-origin beans, store hours, or local delivery.
+              </div>
+            </div>
+
+            <!-- WhatsApp Pay -->
+            <div class="pay-card">
+              <div class="pay-top">
+                <div>
+                  <strong>WhatsApp Pay</strong>
+                  <span id="payRegionNote">Supported region · India via UPI</span>
+                </div>
+                <div class="pill-group" role="group" aria-label="Select payment region preview">
+                  <button type="button" class="tiny-pill is-active" data-pay="in">India · UPI</button>
+                  <button type="button" class="tiny-pill" data-pay="br">Brazil · Card</button>
+                </div>
+              </div>
+
+              <div class="pay-bubble">
+                <div>
+                  <span class="pay-amount" id="payAmount">₹650.00</span>
+                  <span class="pay-sub" id="paySub">Bank account linked via UPI · In-chat transfer</span>
+                </div>
+                <button type="button" class="pay-demo-btn" id="payDemoBtn">Simulate Send</button>
+              </div>
+              <span class="pay-disclaimer">Illustrative UI preview only — no real transactions are made.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conclusion & Summary Matrix -->
+    <section class="section section-white" id="summary">
+      <div class="container">
+        <div class="conclusion-banner reveal">
+          <div class="section-kicker kicker-dark">Conclusion</div>
+          <h2>From a simple status utility to a global digital ecosystem.</h2>
+          <p>
+            By combining secure personal communication, large-scale community management, built-in AI assistance,
+            and commercial tools inside one clean interface, WhatsApp remains an essential everyday utility for
+            billions of people worldwide.
+          </p>
+          <div class="conclusion-actions">
+            <button type="button" class="btn btn-green" id="printGuideBtn">Print / Save as PDF</button>
+            <a class="btn btn-outline-light" href="#top">Back to top ↑</a>
+          </div>
+        </div>
+
+        <div class="matrix-wrap reveal">
+          <h3>Quick-Reference Feature Matrix</h3>
+          <div class="table-scroll">
+            <table class="feature-matrix">
+              <thead>
+                <tr>
+                  <th>Area</th>
+                  <th>Headline Capability</th>
+                  <th>Key Limit / Detail</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Core Messaging</strong></td>
+                  <td>Group chats, rich formatting, reactions, replies, edits, voice &amp; video notes</td>
+                  <td>Up to 1,024 members · 15-min edits · 1x/1.5x/2x · 60s video</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Voice &amp; Video Calls</strong></td>
+                  <td>Global HD calling, screen share, spotlight, call links, PiP</td>
+                  <td>Up to 32 participants per group call</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Media &amp; Files</strong></td>
+                  <td>HD media toggle, editor, documents, live location, vCards</td>
+                  <td>2 GB files · Live location: 15m, 1h, or 8h</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Status &amp; Channels</strong></td>
+                  <td>Ephemeral stories &amp; one-way public broadcasts with polls</td>
+                  <td>24-hour Status · Unlimited Channel followers</td>
+                </tr>
+                <tr>
+                  <td><strong>5. Communities</strong></td>
+                  <td>Grouped chats under a single hub + central Announcements</td>
+                  <td>Ideal for schools, neighborhoods &amp; workplaces</td>
+                </tr>
+                <tr>
+                  <td><strong>6. Privacy &amp; Security</strong></td>
+                  <td>E2EE, Chat/App Lock, Disappearing Messages, View Once, call silencing</td>
+                  <td>Auto-delete: 24h, 7 days, or 90 days</td>
+                </tr>
+                <tr>
+                  <td><strong>7. Meta AI</strong></td>
+                  <td>Search bar assistant, image generation, summaries, <code>@Meta AI</code></td>
+                  <td>Available directly inside chats &amp; groups</td>
+                </tr>
+                <tr>
+                  <td><strong>8. Multi-Device &amp; Backup</strong></td>
+                  <td>Companion sync independent of phone + encrypted cloud backup</td>
+                  <td>Up to 4 linked devices · Google Drive &amp; iCloud</td>
+                </tr>
+                <tr>
+                  <td><strong>9. Business &amp; Pay</strong></td>
+                  <td>Business profiles, catalogs, automation tools, in-chat payments</td>
+                  <td>UPI (India), debit cards (Brazil) &amp; supported regions</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>WhatsApp Feature Overview Guide</strong>
+        <p>Independent informational showcase covering WhatsApp’s core and advanced features. Not affiliated with, endorsed by, or operated by WhatsApp LLC or Meta Platforms, Inc.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#messaging">Messaging</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#business">Business</a>
+        <a href="#summary">Matrix</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating PiP Window (toggled from Section 2) -->
+  <div class="pip-float" id="pipFloat" hidden role="dialog" aria-label="Minimized Picture-in-Picture call preview">
+    <div class="pip-head">
+      <span class="live-dot-green" aria-hidden="true"></span>
+      <span>HD Call · PiP</span>
+      <button type="button" class="pip-close" id="expandPipBtn" aria-label="Return to full call view">↗</button>
+    </div>
+    <div class="pip-body">
+      <div class="tile-avatar tile-av-1 pip-avatar">MK</div>
+      <div class="pip-meta">
+        <strong>Maya Krishnan</strong>
+        <span>Speaking · 04:12</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
